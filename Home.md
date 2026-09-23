@@ -1,6 +1,6 @@
 Welcome to the Inventory-management-platform wiki!
 
-# StockSense — Project Overview
+# Inventory management platform — Project Overview
 
 ## 1. Introduction
 
